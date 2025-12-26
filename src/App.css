@@ -1,0 +1,146 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --primary:rgb(228, 228, 240);
+  --btn-color:rgb(82, 24, 228);
+
+}
+body{
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+#root{
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--primary);
+}
+section{
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px;
+  background-color:rgb(226, 220, 232);
+}
+.todo{
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+}
+.todo>.part1{
+  min-height: 80vh;
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.todo>.part2{
+  height: 100%;
+  width: 65%;
+  padding: 20px;
+  box-shadow:0 0  10px black;
+
+}
+.part1>form{
+  width: 75%;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 0 5px black;
+  gap: 20px;
+  border-radius: 30px;
+}
+.part1>form>button{
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 20px;
+  background-color:var(--btn-color);
+  color: aliceblue;
+  outline: none;
+  font-weight: 500;
+
+}
+.part1>form>button:active{
+  scale: .95;
+}
+.todo-container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+}
+.todo-container>.item{
+  width: 100%;
+  padding:  10px 10px;
+  gap: 10px;
+  border: 3px solid var(--btn-color);
+  transition: .2s linear;
+}
+.todo-container>.item:hover{
+  scale:1.02;
+  background-color: bisque;
+}
+
+.part1>form>input{
+  padding: 10px;
+  width:100%;
+  height:40px;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+
+}
+.part1>form>h1{
+  margin-bottom: 30px;
+
+}
+.part1>form>input:focus{
+  border: 2px solid rgb(255, 0, 162);
+}
+.part1>form>textarea{
+  height: 200px;
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius:5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+
+}
+.item>h2{
+  margin:10px 0 0 ;
+}
+.item>p{
+  color: black;
+}
+.action{
+  margin:10px 0 0 0;
+}
+.action>button:active{
+  padding: 8px 10px;
+  margin:0 10px 0 0 ;
+  border: none;
+  border-radius: 10px;
+}
+.action>button{
+  height: 40px;
+  width: 40px;
+  border-radius: 10px;
+  padding: 10px;
+  gap: 10px;
+}
+.finished{
+  opacity: .5;
+}
